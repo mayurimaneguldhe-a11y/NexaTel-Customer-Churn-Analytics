@@ -22,7 +22,7 @@ Python and Power BI analysis of a simulated telecom customer base: data quality 
 | 1. Data quality checks | Checked the 24 tables for missing values, duplicates, invalid formats, date logic and referential integrity; flagged issues without altering the source data. | `Phase1_DataCleaning_Mayuri_Maneguldhe.ipynb` |
 | 2. Exploratory data analysis | Pandas and Matplotlib analysis of churn by segment, product line, tenure, plan and region. | `Phase2_EDA_Mayuri_Maneguldhe.ipynb` |
 | 3. KPI calculation | Churn rate, segment and product-line churn, retention-offer outcomes and revenue KPIs. | `Phase3_KPIs_Mayuri_Maneguldhe.ipynb` |
-| 4. Dashboard and report | 5-page Power BI dashboard with 20+ DAX measures and a management report. | `Phase4_Dashboard_Mayuri_Maneguldhe.pbix`, `Phase4_Report_Mayuri_Maneguldhe.docx` |
+| 4. Dashboard and report | 5-page Power BI dashboard with 20+ DAX measures and a management report. | `Phase4_Dashboard_Mayuri_Maneguldhe_Final.pbix`, `Phase4_Report_Mayuri_Maneguldhe.docx` |
 
 ## Dashboard
 
