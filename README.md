@@ -28,7 +28,7 @@ Python and Power BI analysis of a simulated telecom customer base: data quality 
 
 Pages: Executive Overview, Customer & Segment, Service & Support, Network & Regional, Campaigns & Revenue.
 
-Open `Phase4_Dashboard_Mayuri_Maneguldhe.pbix` in Power BI Desktop (free), or see `Phase4_Dashboard_Mayuri_Maneguldhe.pdf` for a static export.
+Open `Phase4_Dashboard_Mayuri_Maneguldhe_Final.pbix` in Power BI Desktop (free), or see `Phase4_Dashboard_Mayuri_Maneguldhe_Final.pdf` for a static export.
 
 
 ## Data
